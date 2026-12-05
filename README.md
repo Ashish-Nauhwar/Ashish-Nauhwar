@@ -52,11 +52,5 @@ I'm a Computer Science student passionate about Web Development and Android App 
 ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 
----
 
-# 📊 Most Used Languages:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ashish-Nauhwar&theme=dark&hide_border=false&layout=compact)
 
----
-
-[![](https://komarev.com/ghpvc/?username=Ashish-Nauhwar&icon=0&color=0)](https://visitcount.itsvg.in)
