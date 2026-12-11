@@ -2,11 +2,8 @@
 # 💫 About Me:
 I'm a Computer Science student passionate about Web Development and Android App Development. I enjoy building projects, exploring new technologies, and improving my problem-solving skills.
 
-- 🌐 Interested in Full Stack Web Development
 - 📱 Exploring Android Development with Kotlin and Jetpack Compose
 - 💻 Familiar with C, C++, and Kotlin
-- ⚡ Building web applications using React, Tailwind CSS, Node.js, and Express.js
-- 🗄️ Working with MongoDB and Mongoose
 - 🚀 Always eager to learn, build, and grow as a developer.
 
 ---
