@@ -1,13 +1,11 @@
+
 <div align="center">
 
-# 👋 Hi, I'm Ashish
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,45:123C69,75:007EA7,100:00D4FF&height=230&section=header&text=ASHISH&fontSize=75&fontColor=FFFFFF&fontAlignY=35&animation=twinkling&fontFamily=Fira%20Code&desc=ANDROID%20%7C%20WEB%20DEVELOPER&descSize=18&descAlignY=56" width="100%" />
 
-### 💻 Computer Science Student | Android & Web Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+useful+Android+applications;Exploring+Kotlin+%26+Jetpack+Compose;Creating+full-stack+web+projects;Learning+something+new+every+day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=800&color=00D4FF&center=true&vCenter=true&width=650&height=55&lines=Building+Real+World+Applications;Android+Development+%7C+Kotlin;Web+Development+%7C+React+%26+Node.js;Turning+Ideas+Into+Code" />
 
 </div>
-
 
 ---
 
