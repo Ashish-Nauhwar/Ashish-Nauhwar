@@ -9,15 +9,6 @@
 
 ---
 
-# 💫 About Me:
-I'm a Computer Science student passionate about Web Development and Android App Development. I enjoy building projects, exploring new technologies, and improving my problem-solving skills.
-
-- 📱 Exploring Android Development with Kotlin and Jetpack Compose
-- 💻 Familiar with C, C++, and Kotlin
-- 🚀 Always eager to learn, build, and grow as a developer.
-
----
-
 # 💻 Tech Stack:
 
 ### 👨‍💻 Programming Languages
