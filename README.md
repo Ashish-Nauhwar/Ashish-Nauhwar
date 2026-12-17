@@ -70,7 +70,7 @@ I'm a Computer Science student passionate about Web Development and Android App 
 
 <div align="center">
 
-### 💙 "Building today, improving every day."
+### 💕 "Building today, improving every day."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=100&section=footer" width="100%" />
 
