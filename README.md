@@ -1,3 +1,12 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=ASHISH&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Android%20%26%20Web%20Development&descAlignY=58&descSize=16" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+useful+Android+applications;Exploring+Kotlin+%26+Jetpack+Compose;Creating+full-stack+web+projects;Learning+something+new+every+day" alt="Typing SVG" />
+
+</div>
+
+---
 
 # 💫 About Me:
 I'm a Computer Science student passionate about Web Development and Android App Development. I enjoy building projects, exploring new technologies, and improving my problem-solving skills.
@@ -5,12 +14,6 @@ I'm a Computer Science student passionate about Web Development and Android App 
 - 📱 Exploring Android Development with Kotlin and Jetpack Compose
 - 💻 Familiar with C, C++, and Kotlin
 - 🚀 Always eager to learn, build, and grow as a developer.
-
----
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-chaudhary-b91a71383/)
 
 ---
 
@@ -52,6 +55,26 @@ I'm a Computer Science student passionate about Web Development and Android App 
 ![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-chaudhary-b91a71383/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 "Building today, improving every day."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=100&section=footer" width="100%" />
+
+</div>
 
 
 
